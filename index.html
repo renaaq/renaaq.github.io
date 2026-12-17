@@ -1,53 +1,184 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Página Personal</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renato López · Proyectos</title>
+  <meta name="description" content="Proyectos web de Renato López: una tienda online en producción, una app de gestión para una tienda de ropa y más.">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="wrapper">
-    <header>
-        <nav class="navbar">
-            <div class="brand">
-                <h2>R<span>L</span></h2>
-            </div>
-            <ul class="menu">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Sobre mi</a></li>
-                <li><a href="#">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
-     <header>  <h1 class="titulo"> Bienvenido a mi portafolio web</h1> </header>
 
-    <section id="sobre-mi">
-        
-        <h2 class="subtitulosm">Sobre mi</h2>
-        <div class="sobremi">
-        <p class="parrafosm"> Hola! Me llamo Renato y este es mi portafolio web, aqui veras mis futuros proyectos y trabajos como desarrollador web</p>
+  <header class="cabecera">
+    <div class="contenedor cabecera-fila">
+      <div class="presentacion">
+        <img class="foto" src="img/renato.jpg" alt="Foto de Renato López" width="64" height="64">
+        <div>
+          <h1>Renato López</h1>
+          <p class="bajada" data-en="I build websites and apps. IT Analyst student at ORT, Montevideo.">Hago sitios y aplicaciones. Estudio Analista en TI en ORT, Montevideo.</p>
+        </div>
+      </div>
+      <button class="idioma" id="idioma" type="button" aria-label="Switch to English">EN</button>
+    </div>
+    <nav class="contenedor contacto" aria-label="Contacto">
+      <a href="mailto:renlopez08@icloud.com">renlopez08@icloud.com</a>
+      <a href="https://github.com/renaaq" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/renato-lopez-ee727b20309" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="cv-renato-lopez.pdf" target="_blank" rel="noopener" data-en="Resume (PDF)">CV (PDF)</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Proyecto 1 -->
+    <section class="proyecto" id="cypher">
+      <div class="contenedor">
+        <p class="numero">01</p>
+        <h2>CYPHER CLTH</h2>
+        <p class="resumen" data-en="Online store for a Uruguayan streetwear brand. It is live and already making sales.">Tienda online para una marca uruguaya de ropa streetwear. Está publicada y ya vende.</p>
+
+        <dl class="datos">
+          <div><dt data-en="Year">Año</dt><dd>2026</dd></div>
+          <div><dt data-en="Type">Tipo</dt><dd data-en="Online store">Tienda online</dd></div>
+          <div><dt data-en="Built with">Hecho con</dt><dd>Next.js, Tailwind CSS, PostgreSQL, Vercel</dd></div>
+          <div><dt data-en="Status">Estado</dt><dd data-en="Live">En producción</dd></div>
+        </dl>
+
+        <figure class="principal">
+          <img src="img/cypher-home.jpg" alt="Home de CYPHER CLTH" width="1280" height="800" data-ampliable>
+        </figure>
+
+        <div class="texto">
+          <div>
+            <h3 data-en="The problem">El problema</h3>
+            <p data-en="The brand needed its own online store, without Shopify, with an identity that matched its clothes: street photos, big type and the garment in the center.">La marca necesitaba una tienda online propia, sin Shopify, con una identidad que acompañara la ropa: fotos de calle, tipografía grande y la prenda en el centro.</p>
+          </div>
+          <div>
+            <h3 data-en="What I did">Qué hice</h3>
+            <p data-en="I started from a list of about 50 requirements and split it into small tasks. I defined the look of the site (colors, typography and how each part should look), built it page by page with Claude Code, and tested every change on mobile and desktop. I also set up the domain, Mercado Pago payments, confirmation emails and an admin panel where the brand uploads its clothes.">Partí de una lista de unos 50 requerimientos y la dividí en tareas chicas. Definí cómo se tenía que ver el sitio (colores, tipografía y cómo es cada parte), lo armé página por página con Claude Code y probé cada cambio en celular y en compu. También configuré el dominio, el pago con Mercado Pago, los mails de confirmación y un panel donde la marca carga sus prendas.</p>
+          </div>
+        </div>
+
+        <div class="galeria">
+          <img src="img/cypher-lastdrop.jpg" alt="Sección Last Drop" width="1280" height="800" loading="lazy" data-ampliable>
+          <img src="img/cypher-producto.jpg" alt="Página de producto" width="1280" height="800" loading="lazy" data-ampliable>
+          <img src="img/cypher-carrito.jpg" alt="Carrito abierto" width="1280" height="800" loading="lazy" data-ampliable>
+        </div>
+        <div class="galeria celulares">
+          <img src="img/cypher-mobile.jpg" alt="Home en celular" width="390" height="844" loading="lazy" data-ampliable>
+          <img src="img/cypher-mobile-producto.jpg" alt="Producto en celular" width="390" height="844" loading="lazy" data-ampliable>
+        </div>
+
+        <p class="enlaces">
+          <a href="https://cypherclth.com" target="_blank" rel="noopener" data-en="Visit the store →">Ver la tienda →</a>
+          <a href="https://github.com/renaaq/cypher-clth-storefront" target="_blank" rel="noopener" data-en="View code →">Ver el código →</a>
+        </p>
       </div>
     </section>
 
-    <div class="imagenss">
-        <img src="images.jpeg" height="300px">
-        <img src="imagen2.jpg" height="300px">
-    </div>
-    
-    <section id="experiencia">
-        
-        <h2 class="subtitulo">Durante las primeras semanas del curso, aprendi sobre HTML, CSS y cómo crear páginas web básicas. Este proyecto es una muestra de lo que he aprendido hasta ahora</h2>
-   
+    <!-- Proyecto 2 -->
+    <section class="proyecto" id="resecondhand">
+      <div class="contenedor">
+        <p class="numero">02</p>
+        <h2>ReSecondHand</h2>
+        <p class="resumen" data-en="Desktop app to run a consignment clothing store. Made in a team of two and sold to the client.">App de escritorio para gestionar una tienda de ropa en consignación. Hecha en equipo de dos y vendida al cliente.</p>
+
+        <dl class="datos">
+          <div><dt data-en="Year">Año</dt><dd>2026</dd></div>
+          <div><dt data-en="Type">Tipo</dt><dd data-en="Desktop app (Windows)">App de escritorio (Windows)</dd></div>
+          <div><dt data-en="Built with">Hecho con</dt><dd>Electron, JavaScript, Node.js, SQLite</dd></div>
+          <div><dt data-en="Status">Estado</dt><dd data-en="Delivered to the client">Entregada al cliente</dd></div>
+        </dl>
+
+        <figure class="principal">
+          <img src="img/resecondhand-inicio.jpg" alt="Pantalla de inicio de ReSecondHand" width="1280" height="800" loading="lazy" data-ampliable>
+          <figcaption data-en="Screens with sample data: the client's real data is not shown.">Pantallas con datos de ejemplo: los datos reales del cliente no se muestran.</figcaption>
+        </figure>
+
+        <div class="texto">
+          <div>
+            <h3 data-en="The problem">El problema</h3>
+            <p data-en="The store sells clothes that other people leave on consignment. For each sale it has to know whose garment it was, how much goes to that person and how much stays with the store, and pay each one at the end of the month.">La tienda vende ropa que otras personas dejan en consignación. Por cada venta tiene que saber de quién era la prenda, cuánto le corresponde a esa persona y cuánto a la tienda, y pagarle a cada una a fin de mes.</p>
+          </div>
+          <div>
+            <h3 data-en="What we did">Qué hicimos</h3>
+            <p data-en="An app that works without internet on the store's computer. It registers clients, garments and sales, calculates each person's share (50/50 by default), records payments, makes the monthly closing and exports a PDF report for each client. It installs with a Windows .exe and has backups.">Una app que funciona sin internet en la compu del local. Registra clientes, prendas y ventas, calcula cuánto le toca a cada persona (50/50 por defecto), registra los pagos, hace el cierre del mes y saca un reporte en PDF por cliente. Se instala con un .exe de Windows y tiene copias de seguridad.</p>
+          </div>
+        </div>
+
+        <div class="galeria dos">
+          <img src="img/resecondhand-prendas.jpg" alt="Listado de prendas" width="1280" height="800" loading="lazy" data-ampliable>
+          <img src="img/resecondhand-ventas.jpg" alt="Historial de ventas" width="1280" height="800" loading="lazy" data-ampliable>
+        </div>
+
+        <p class="enlaces nota" data-en="Private code: it is a client project.">El código es privado porque es un proyecto de cliente.</p>
+      </div>
     </section>
 
-    <footer id="redes-sociales">
-        <h2 class="sigueme">Sígueme en Redes Sociales</h2>
-        <div class="social-links">
-            <a href="https://www.instagram.com/renaalopez._" target="_blank"><img src="instagram.jpeg" alt="HTML tutorial" style="width:100px;height:100px;"></a>
-            <a href="https://www.facebook.com/profile.php?id=100016103027287&locale=es_LA"target="_blank"><img src="facebook.png" alt="Facebook" style="width:100px;height:100px;"></a>
-            <a href="https://www.linkedin.com/in/renato-lopez-727b20309/"target="_blank"><img src="linkedin.webp" alt="linkedin" style="width:100px;height:100px;"></a>
+    <!-- Proyecto 3 -->
+    <section class="proyecto" id="grdevs">
+      <div class="contenedor">
+        <p class="numero">03</p>
+        <h2 data-en="G&amp;R Devs website">Sitio de G&amp;R Devs</h2>
+        <p class="resumen" data-en="Website for the small software company I run with a partner.">Sitio web de la empresa chica de desarrollo que tengo con un socio.</p>
+
+        <dl class="datos">
+          <div><dt data-en="Year">Año</dt><dd>2026</dd></div>
+          <div><dt data-en="Type">Tipo</dt><dd data-en="Company website">Sitio institucional</dd></div>
+          <div><dt data-en="Built with">Hecho con</dt><dd>HTML, CSS, JavaScript</dd></div>
+          <div><dt data-en="Status">Estado</dt><dd data-en="In progress">En desarrollo</dd></div>
+        </dl>
+
+        <figure class="principal">
+          <img src="img/grdevs.jpg" alt="Portada del sitio de G&amp;R Devs" width="1280" height="800" loading="lazy" data-ampliable>
+        </figure>
+
+        <div class="texto una">
+          <p data-en="A one-page site with no frameworks: services, how we work, clients and contact. I made it with plain HTML, CSS and JavaScript so it is light and easy to host anywhere.">Una página única, sin frameworks: servicios, cómo trabajamos, clientes y contacto. La hice con HTML, CSS y JavaScript comunes para que sea liviana y se pueda publicar en cualquier lado.</p>
         </div>
-    </footer>
-</div>
+
+        <p class="enlaces">
+          <a href="https://github.com/Gianluca-pul/gr-devs-web" target="_blank" rel="noopener" data-en="View code →">Ver el código →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Otros -->
+    <section class="otros">
+      <div class="contenedor">
+        <h2 data-en="Earlier projects">Proyectos anteriores</h2>
+        <ul>
+          <li>
+            <a href="https://github.com/pablodur2000/e-commerce.github.io" target="_blank" rel="noopener"><strong>E-commerce · Jóvenes a Programar</strong></a>
+            <span data-en="2024 · Team of 4. I built the product search, the login check, the profile with photo upload and the payment form validation. HTML, CSS and JavaScript.">2024 · Equipo de cuatro. Hice la búsqueda de productos, el chequeo de login, el perfil con foto y la validación del formulario de pago. HTML, CSS y JavaScript.</span>
+          </li>
+          <li>
+            <a href="https://github.com/renaaq/travelBloom" target="_blank" rel="noopener"><strong>TravelBloom</strong></a>
+            <span data-en="2025 · Travel recommendations site, final project of an IBM course. HTML, CSS and JavaScript.">2025 · Sitio de recomendaciones de viaje, proyecto final de un curso de IBM. HTML, CSS y JavaScript.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p data-en="Want to talk? Write to me:">¿Querés hablar? Escribime:</p>
+      <p class="pie-mail"><a href="mailto:renlopez08@icloud.com">renlopez08@icloud.com</a></p>
+      <p class="pie-links">
+        <a href="https://github.com/renaaq" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/renato-lopez-ee727b20309" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="cv-renato-lopez.pdf" target="_blank" rel="noopener" data-en="Resume (PDF)">CV (PDF)</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="visor" id="visor" hidden>
+    <button class="visor-cerrar" id="visor-cerrar" type="button" aria-label="Cerrar">×</button>
+    <img id="visor-img" src="" alt="">
+  </div>
+
+  <script src="main.js"></script>
+</body>
 </html>
